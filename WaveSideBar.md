@@ -1,8 +1,8 @@
 [来自：https://github.com/gjiazhe/WaveSideBar](https://github.com/gjiazhe/WaveSideBar)
 
-# 1.来自：WaveSideBar
+## 1.来自：WaveSideBar
   
-#2. xml
+##2. xml
     <?xml version="1.0" encoding="utf-8"?>
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
@@ -23,7 +23,7 @@
         app:sidebar_text_color="#8D6E63" />
 </RelativeLayout>
 
-# 3.java
+## 3.java
 
 public class SideBarMainActivity extends AppCompatActivity {
     private RecyclerView rvContacts;
@@ -67,7 +67,7 @@ public class SideBarMainActivity extends AppCompatActivity {
     }
 }
 
-#4.data  contacts.java中：
+##4.data  contacts.java中：
 
 public static List<Contact> getChineseContacts() {
         List<Contact> contacts = new ArrayList<>();
@@ -100,7 +100,7 @@ public static List<Contact> getChineseContacts() {
         return contacts;
     }
 
-# 5. Adapter中
+## 5. Adapter中
 
 public class ContactsAdapter extends RecyclerView.Adapter<ContactsAdapter.ContactsViewHolder> {
 
