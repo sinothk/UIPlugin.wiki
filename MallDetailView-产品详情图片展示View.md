@@ -36,3 +36,5 @@
                 // imgUrl被长按图片的Url
             }
         });
+![demo](https://github.com/sinothk/UIPlugin/blob/master/imgs/MallDetailView.png)
+
