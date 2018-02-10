@@ -1,6 +1,7 @@
 # 使用在商城产品详情页展示图片：
 
 ## xml中引入MallDetailView，基类为LinearLayout，所以有LinearLayout的所有属性
+
 <ScrollView
         android:layout_width="match_parent"
         android:layout_height="match_parent">
