@@ -1,4 +1,4 @@
-# 1. 引入UIPlugin
+# 1. 引入UIPlugin：见Home Page
 
 # 2. 
      <com.sinothk.ui.banner.BannerView
