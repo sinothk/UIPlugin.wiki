@@ -75,4 +75,4 @@ SwitchButton
             public void onCheckedChanged(SwitchButton view, boolean isChecked) {
                 //TODO do your job
                 OToastUtil.show("isChecked = " + isChecked);
-![图片](https://github.com/sinothk/UIPlugin/blob/master/imgs/img.png?raw=true)
+![图片](https://github.com/sinothk/UIPlugin/blob/master/imgs/SwitchTabDemo.png?raw=true)
