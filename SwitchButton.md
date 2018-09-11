@@ -78,3 +78,4 @@ SwitchButton
             }
         });
 
+https://github.com/sinothk/UIPlugin/blob/master/imgs/img.png?raw=true
