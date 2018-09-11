@@ -78,4 +78,4 @@ SwitchButton
             }
         });
 
-https://github.com/sinothk/UIPlugin/blob/master/imgs/img.png?raw=true
+![图片](https://github.com/sinothk/UIPlugin/blob/master/imgs/img.png)
