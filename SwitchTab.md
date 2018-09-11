@@ -1,3 +1,5 @@
+来自：https://github.com/KingJA/SwitchButton
+
 # 1.xml
 
   <resources>
