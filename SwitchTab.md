@@ -1,16 +1,16 @@
 # 1.xml
-  <?xml version="1.0" encoding="utf-8"?>
+
   <resources>
     <array name="switch_tabs">
         <item>点个Star</item>
         <item>狠心拒绝</item>
         <item>狠心item</item>
     </array>
-
   </resources>
 
 ## 布局：
-  <com.sinothk.ui.tab.switchTab.lv1.SwitchMultiButton
+
+        <com.sinothk.ui.tab.switchTab.lv1.SwitchMultiButton
         android:id="@+id/switchmultibutton"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -24,7 +24,7 @@
         app:smb_textSize="14sp"
         app:smb_typeface="DeVinneTxtBT.ttf" />
 
-    <com.sinothk.ui.tab.switchTab.lv1.SwitchMultiButton
+        <com.sinothk.ui.tab.switchTab.lv1.SwitchMultiButton
         android:id="@+id/switchmultibutton2"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -61,3 +61,4 @@
 
         mSwitchMultiButton2.setSelectedTab(0);
 
+![图片](https://github.com/sinothk/UIPlugin/blob/master/imgs/SwitchTabDemoActivity.png?raw=true)
