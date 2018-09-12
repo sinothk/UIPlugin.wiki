@@ -82,3 +82,5 @@
             app:riv_oval="false" />
     </LinearLayout>
 </ScrollView>
+
+![图片](https://github.com/sinothk/UIPlugin/blob/master/imgs/rounded_imageview.png?raw=true)
