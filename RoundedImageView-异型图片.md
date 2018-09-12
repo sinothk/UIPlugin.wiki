@@ -1,3 +1,7 @@
+出处：https://github.com/vinc3m1/RoundedImageView
+
+编辑：https://github.com/sinothk/RoundedImageView
+
 # 使用：XML
 
 <?xml version="1.0" encoding="utf-8"?>
